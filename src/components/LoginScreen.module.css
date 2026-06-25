@@ -1,0 +1,66 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.scene {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.card {
+  background: var(--cream);
+  border-top: 3px solid var(--ink);
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nowPlaying {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  color: var(--terra-dk);
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.sub {
+  font-family: 'VT323', monospace;
+  font-size: 17px;
+  color: var(--ink-light);
+  text-align: center;
+  line-height: 1.3;
+}
+
+.err {
+  background: #fce;
+  border: 2px solid var(--terra);
+  padding: 6px 10px;
+  font-family: 'VT323', monospace;
+  font-size: 15px;
+  color: var(--terra-dk);
+  width: 100%;
+  text-align: center;
+}
+
+.loginBtn {
+  font-size: 8px !important;
+  padding: 10px 20px !important;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.hint {
+  font-family: 'VT323', monospace;
+  font-size: 13px;
+  color: var(--ink-light);
+  text-align: center;
+  line-height: 1.5;
+  opacity: 0.75;
+}

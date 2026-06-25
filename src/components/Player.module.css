@@ -1,0 +1,245 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+.scene {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.panel {
+  background: var(--cream);
+  border-top: 3px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  max-height: 68%;
+  overflow: hidden;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  border-bottom: 2px solid var(--ink);
+  flex-shrink: 0;
+}
+.tab {
+  flex: 1;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  padding: 6px 4px;
+  background: var(--parchment);
+  border: none;
+  border-right: 1px solid var(--ink);
+  cursor: pointer;
+  color: var(--ink-light);
+  transition: background .1s;
+}
+.tab:last-child { border-right: none; }
+.tab:hover { background: var(--blush); }
+.activeTab {
+  background: var(--cream);
+  color: var(--terra-dk);
+  border-bottom: 2px solid var(--cream);
+  margin-bottom: -2px;
+}
+
+/* NOW PLAYING */
+.nowPlaying {
+  padding: 12px 14px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  overflow-y: auto;
+}
+
+/* ERROR */
+.sdkError {
+  background: #fce8d8;
+  border: 2px solid var(--terra);
+  padding: 6px 8px;
+  font-family: 'VT323', monospace;
+  font-size: 14px;
+  color: var(--terra-dk);
+  text-align: center;
+}
+
+/* TRACK META */
+.trackMeta {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.albumArt {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  object-fit: cover;
+  image-rendering: auto;
+}
+.albumPlaceholder {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  background: var(--lav);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+.trackText { flex: 1; min-width: 0; }
+.nowLabel {
+  font-family: 'VT323', monospace;
+  font-size: 13px;
+  color: var(--ink-light);
+  margin-bottom: 1px;
+}
+.trackName {
+  font-family: 'VT323', monospace;
+  font-size: 26px;
+  color: var(--ink);
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.trackArtist {
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+  color: var(--teal-dk);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.albumName {
+  font-family: 'VT323', monospace;
+  font-size: 13px;
+  color: var(--lav-dk);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.discBadge {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: var(--lav-dk);
+  margin-top: 3px;
+}
+
+/* PROGRESS */
+.progressRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.timeLbl {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: var(--ink-light);
+  min-width: 26px;
+  text-align: center;
+  flex-shrink: 0;
+}
+.progressBar {
+  flex: 1;
+  height: 14px;
+  background: var(--parchment);
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: pointer;
+  position: relative;
+  overflow: visible;
+}
+.progressFill {
+  height: 100%;
+  background: var(--terra);
+  background-image: repeating-linear-gradient(
+    90deg, var(--terra) 0px, var(--terra) 5px,
+    var(--terra-dk) 5px, var(--terra-dk) 7px
+  );
+  transition: width 0.05s linear;
+}
+.playhead {
+  position: absolute;
+  top: -3px;
+  width: 6px;
+  height: 18px;
+  background: var(--ink);
+  transform: translateX(-50%);
+  pointer-events: none;
+  transition: left 0.05s linear;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.ctrlBtn {
+  font-size: 8px !important;
+  padding: 7px 10px !important;
+  min-width: 44px;
+}
+.playBtn {
+  flex: 1;
+  font-size: 8px !important;
+  padding: 12px 14px !important;
+  text-align: center;
+}
+.activeCtrl {
+  background: var(--sage) !important;
+  color: var(--cream) !important;
+  border-color: var(--sage-dk) !important;
+  box-shadow: 2px 2px 0 var(--sage-dk) !important;
+}
+
+/* VOLUME */
+.volumeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.volIcon {
+  font-family: 'VT323', monospace;
+  font-size: 16px;
+  color: var(--ink-light);
+  flex-shrink: 0;
+}
+.volumeSlider {
+  flex: 1;
+  height: 6px;
+  accent-color: var(--terra);
+  cursor: pointer;
+}
+.volVal {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: var(--ink-light);
+  min-width: 20px;
+  text-align: right;
+}
+
+/* EMPTY / LOADING */
+.emptyState {
+  padding: 16px 8px;
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: var(--lav-dk);
+  line-height: 2.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pickBtn {
+  margin-top: 10px;
+  font-size: 8px !important;
+  padding: 8px 16px !important;
+}

@@ -1,0 +1,60 @@
+.list {
+  overflow-y: auto;
+  max-height: 100%;
+  padding: 4px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(42,26,14,0.1);
+  transition: background .1s;
+}
+.row:hover { background: var(--parchment); }
+.activeRow { background: var(--lav) !important; }
+
+.num {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: var(--lav-dk);
+  min-width: 16px;
+  text-align: right;
+}
+.info { flex: 1; min-width: 0; }
+.name {
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.artist {
+  font-family: 'VT323', monospace;
+  font-size: 13px;
+  color: var(--teal-dk);
+}
+.dur {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  color: var(--lav-dk);
+  min-width: 28px;
+  text-align: right;
+}
+.noPreviewDot {
+  font-size: 10px;
+  color: var(--lav-dk);
+  opacity: 0.5;
+}
+
+.empty {
+  padding: 20px;
+  text-align: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: var(--lav-dk);
+  line-height: 2.2;
+}
